@@ -2,8 +2,8 @@
 
 
 **Team Member Names/emails:**
-Kevin Rak | k.rak@vikes.csuohio.edu
-Eric Eilberg | eric.eilberg@gmail.com
+- Kevin Rak | k.rak@vikes.csuohio.edu
+- Eric Eilberg | eric.eilberg@gmail.com
 
 
 **Project Title:**  Wireless Temperature and Humidity Sensor Network
