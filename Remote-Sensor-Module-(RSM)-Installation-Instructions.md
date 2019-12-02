@@ -21,7 +21,7 @@ With all the dependencies installed, you can no execute ./RSM.py
 
 USAGE:
 
-RSM.py <hostname> <SQL_server_ip>
+RSM.py [hostname] [SQL_server_ip]
 
 both command line argument are optional. The program will take the first argument and use it as the hostname for this RSM. If none supplied it will default to the MAC address. The second argument will be used as the target SQL server to open. If not supplied the program will default to localhost.
 
