@@ -14,7 +14,7 @@ sudo pip install Adafruit_DHT (Installs adafruit's code for the DHT sensor)
 sudo pip install numpy (installs numpy for mathematical functions)
 
 At this point you have all dependencies installed. You can connect the DHT. Is coded for the following pinout:
-![Pin Out Diagram](![rsm_pinout](https://user-images.githubusercontent.com/56095993/69990850-7d10be80-1514-11ea-997a-37ca111b1f13.png))
+![Pin Out Diagram](https://i.imgur.com/mWPweWR.png)
 
 
 With all the dependencies installed, you can no execute ./RSM.py
