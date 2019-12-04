@@ -12,4 +12,5 @@ Every effort was made to ensure this is high quality software. This includes:
   * Providing future capability for automated unit testing, integration testing, and regression testing.
 
 The original technology stack of DRESS:
+
 ![DRESS TechStack](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/eec521_techstack.png?token=ACEG5O7A2MK7ZHFZ24FHH7S56CS5W)
