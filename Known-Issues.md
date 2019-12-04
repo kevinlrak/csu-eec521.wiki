@@ -1,0 +1,1 @@
+* Note: The current configuration uses a MySQL TIMESTAMP column parsed by JavaScript's Date.Parse() function. The MySQL timestamp is not actually a valid timestamp by the JavaScript specification. However, Google Chrome's JavaScript engine handles it nicely. Therefore, the GUI will currently only work in Google Chrome.
