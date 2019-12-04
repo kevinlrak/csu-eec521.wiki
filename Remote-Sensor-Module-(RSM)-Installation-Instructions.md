@@ -26,7 +26,7 @@ At this point you have all dependencies installed. You can connect the DHT. Is c
 ![Pin Out Diagram](https://i.imgur.com/mWPweWR.png)
 
 
-With all the dependencies installed, you can no execute ./RSM.py
+With all the dependencies installed, you can now execute ./RSM.py
 
 USAGE:
 
