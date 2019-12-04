@@ -1,5 +1,8 @@
 Checkout out out [User Guide](https://github.com/kevinlrak/csu-eec521/wiki/User-Guide).
 
+# Found a bug?
+Please feel free to report issues on https://github.com/kevinlrak/csu-eec521/issues
+
 Note that Doxygen generated documenation is available via the [GitHub Pages](https://kevinlrak.github.io/csu-eec521/main_8cpp.html).
 
 Every effort was made to ensure this is high quality software. This includes:
@@ -23,5 +26,6 @@ The original architecture of DRESS:
 
 ![DRESS Architecture](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/dress.svg?token=ACEG5OYFPETNBLSRWGR2SYS56CTDK&sanitize=true)
 
-# Found a bug?
-Please feel free to report issues on https://github.com/kevinlrak/csu-eec521/issues
+DRESS Timeline Gantt Chart:
+
+![Gantt Chart](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/DRESS_GANTT.png)
