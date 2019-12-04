@@ -6,4 +6,7 @@ Note that Doxygen generated documenation is available via the [GitHub Pages](htt
 
 Every effort was made to ensure this is high quality software. This includes:
 * Ensuring external dependencies are encapsulated, so that replacing them has minimal impact on the DRESS code.
-* Using Travis CI Continuous Integration to ensure that changes are able to build, documentation is up to date, and provide the ability to run automated Unit Tests, Integration Tests, and Static Analysis in the future.
+* Using Continuous Integration via GitHub integration with TravisCI ([report](https://travis-ci.com/kevinlrak/csu-eec521))
+  * Ensuring that new code changes successfully build before merging them into the master branch.
+  * Running Static Analysis via OCLint ([report](https://kevinlrak.github.io/csu-eec521/oclint.html)) to find defects and ensure compliance with best practices
+  * Providing future capability for automated unit testing, integration testing, and regression testing.
