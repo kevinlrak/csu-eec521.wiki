@@ -1,5 +1,3 @@
-Welcome to the csu-eec521 wiki!
-
 Checkout out out [User Guide](https://github.com/kevinlrak/csu-eec521/wiki/User-Guide).
 
 Note that Doxygen generated documenation is available via the [GitHub Pages](https://kevinlrak.github.io/csu-eec521/main_8cpp.html).
@@ -21,3 +19,6 @@ The original technology stack of DRESS:
 The original architecture of DRESS:
 
 ![DRESS Architecture](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/dress.svg?token=ACEG5OYFPETNBLSRWGR2SYS56CTDK&sanitize=true)
+
+# Found a bug?
+Please feel free to report issues on https://github.com/kevinlrak/csu-eec521/issues
