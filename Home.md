@@ -11,6 +11,9 @@ Every effort was made to ensure this is high quality software. This includes:
   * Running Static Analysis via OCLint ([report](https://kevinlrak.github.io/csu-eec521/oclint.html)) to find defects and ensure compliance with best practices
   * Providing future capability for automated unit testing, integration testing, and regression testing.
 
+# Design
+Note: Some of the following has changed in response to [Change Requests](https://github.com/kevinlrak/csu-eec521/wiki/Change-Requests)
+
 The original technology stack of DRESS:
 
 ![DRESS TechStack](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/eec521_techstack.png?token=ACEG5O7A2MK7ZHFZ24FHH7S56CS5W)
