@@ -3,6 +3,7 @@ Checkout out out [User Guide](https://github.com/kevinlrak/csu-eec521/wiki/User-
 # Found a bug?
 Please feel free to report issues on https://github.com/kevinlrak/csu-eec521/issues
 
+# Code Quality
 Note that Doxygen generated documenation is available via the [GitHub Pages](https://kevinlrak.github.io/csu-eec521/main_8cpp.html).
 
 Every effort was made to ensure this is high quality software. This includes:
