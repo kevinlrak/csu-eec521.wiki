@@ -27,6 +27,6 @@ GRANT ALL PRIVILEGES ON DRESS_ATMOSPHERIC.* TO 'monitor'@'%';
 
 use DRESS_ATMOSPHERIC;
 
-CREATE TABLE DHT11(datetime DATETIME NOT NULL DEFAULT NOW(), sensor_number TEXT, temperature NUMERIC, humidity NUMERIC);
+CREATE TABLE DHT11(datetime TIMESTAMP NOT NULL DEFAULT NOW(), sensor_number TEXT, temperature NUMERIC, humidity NUMERIC);
 
 your SQL server is now set up and ready to store data from various RSMs!
