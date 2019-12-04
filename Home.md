@@ -14,3 +14,7 @@ Every effort was made to ensure this is high quality software. This includes:
 The original technology stack of DRESS:
 
 ![DRESS TechStack](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/eec521_techstack.png?token=ACEG5O7A2MK7ZHFZ24FHH7S56CS5W)
+
+The original architecture of DRESS:
+
+![DRESS Architecture](https://raw.githubusercontent.com/kevinlrak/csu-eec521/master/design/dress.svg?token=ACEG5OYFPETNBLSRWGR2SYS56CTDK&sanitize=true)
